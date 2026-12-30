@@ -1,5 +1,7 @@
 > Latest translations / 翻訳の最新版: [0-LATEST-TRANSLATIONS.md](0-LATEST-TRANSLATIONS.md)
 
+> **このリポジトリは廃止しました。後継は [RHTML](https://github.com/aon-co-jp/RHTML) です。**
+
 # rhtml5
 
 HTML5相当のブラウザエンジン級パーサー/DOM実装を、一から開発するプロジェクト。
