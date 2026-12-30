@@ -1,3 +1,5 @@
+> **このリポジトリは廃止しました。後継は [RHTML](https://github.com/aon-co-jp/RHTML) です。**
+
 # rhtml5
 
 HTML5相当のブラウザエンジン級パーサー/DOM実装を、一から開発するプロジェクト。
